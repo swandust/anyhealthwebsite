@@ -1,0 +1,26 @@
+.editions{padding-block:2rem 4rem}
+.editions h2,.edition-reader h2{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:800;line-height:1.13;letter-spacing:-.04em;color:#132746}
+.edition-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:2rem 1.25rem;margin-top:1.5rem}
+.edition-card{display:block;color:#132746}
+.edition-card img{width:100%;height:auto;border-radius:.75rem}
+.edition-card h3{font-size:1.2rem;font-weight:750;line-height:1.25}
+.edition-card:hover h3{text-decoration:underline}
+.edition-meta{display:block;font-size:.78rem;font-weight:700;color:#346753;margin:.7rem 0 .3rem}
+.edition-reader{margin:2rem auto;max-width:42rem;padding-block:1rem;border-block:1px solid #cbdcd4}
+.edition-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;margin-top:1rem;background:#ecf1ed}
+.edition-slide{min-width:0;flex:0 0 100%;scroll-snap-align:start;margin:0}
+.edition-slide img{width:100%;height:auto;display:block}
+.edition-controls,.edition-actions{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+.edition-controls{justify-content:center;padding:.5rem}
+.edition-reader [hidden]{display:none}
+.edition-controls button,.edition-actions button,.edition-actions a{border:1px solid #abbbb3;border-radius:.45rem;min-height:44px;padding:.6rem .85rem;font-weight:650}
+.edition-controls button:disabled{opacity:.4}
+.edition-share{padding:1.25rem;background:#edf4ef;border-radius:.6rem;margin:.75rem 0}
+.edition-share h3,.edition-text h3,.edition-text h4{font-weight:750}
+.edition-share p{margin:.5rem 0 1rem}.edition-share .edition-hint{font-size:.85rem;margin:.8rem 0 0}
+.edition-linkedin{background:#16483b;color:white}
+.edition-text{margin:.75rem 0}.edition-text summary{cursor:pointer;font-weight:650}
+.edition-text li{margin:.45rem 0}.edition-text a{text-decoration:underline}
+.edition-text ol,.edition-text ul{padding:.5rem 1rem}
+.edition-reader :focus-visible,.edition-card:focus-visible{outline:3px solid #126955;outline-offset:3px}
+.industry-post{margin:1.5rem 0}.industry-post img{height:auto;max-width:100%}.industry-post figcaption{font-size:.875rem}
