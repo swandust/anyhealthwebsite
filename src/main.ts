@@ -1,4 +1,5 @@
 import './style.css';
+import './editorial';
 import { initConsentAndTracking, trackEvent, submitLead } from './tracking';
 import { initHero } from './hero';
 

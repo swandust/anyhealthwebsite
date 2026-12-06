@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PROM Collection Automation: Getting Patient-Reported Outcomes Without the Clipboard | AnyHealth.AI</title>
+<meta name="description" content="How healthcare organisations automate PROM collection on WhatsApp: response rates, timing windows, which instruments survive a messaging channel, and what outsourced PROMs collection costs in staff time. A practical guide for clinics and hospital groups.">
+<link rel="canonical" href="https://www.anyhealth.asia/blog/prom-collection-automation">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AnyHealth.AI">
+<meta property="og:title" content="PROM Collection Automation: Patient-Reported Outcomes Without the Clipboard">
+<meta property="og:description" content="How healthcare organisations automate PROM collection on WhatsApp: response rates, timing windows, which instruments survive a messaging channel, and what outsourced PROMs collection costs in staff time. A practical guide for clinics and hospital groups.">
+<meta property="og:url" content="https://www.anyhealth.asia/blog/prom-collection-automation">
+<meta property="og:image" content="https://www.anyhealth.asia/assets/og-image.png">
+<link rel="icon" href="/assets/favicon.png"><script type="module" src="/src/main.ts"></script>
+</head><body>
+<!-- @include partials/header.html -->
+<main id="main"><article class="pt-32 pb-20 sm:pt-40"><div class="container-site max-w-3xl">
+<nav aria-label="Breadcrumb"><a href="/blog">Blog</a></nav>
+<h1 class="mt-4 text-3xl font-extrabold leading-tight text-navy-900 sm:text-4xl">PROM collection automation, without the clipboard</h1>
+<p class="mt-6 text-lg leading-relaxed text-navy-700 sm:text-xl">Patient-reported outcome measures decide whether value-based care can be measured at all. Most programmes stall for an unglamorous reason: the measurement channel is less convenient than the thing being measured.</p>
+<!-- @editorial-gallery -->
+<div class="container-site max-w-3xl prose-post">
+        <h2>Why PROM programmes stall</h2>
+        <p>Patient-reported outcome measures are the only data in healthcare that comes from the individual rather than the instrument. They decide whether value-based contracts can be measured at all, and most programmes still collapse for an unglamorous reason: nobody fills the forms in.</p>
+        <p>The usual collection methods each fail in a predictable way. Paper at the front desk gets completed by whoever is already in the building, which is the opposite of the population the measure needs. Email reaches an inbox that clinical correspondence shares with marketing. Patient portals require a password set up months earlier and forgotten the same week. Phone follow-up works and costs more per response than the response is worth.</p>
+        <p>The pattern is consistent: the measurement channel is less convenient than the thing being measured.</p>
+        <h2>What changes on a messaging channel</h2>
+        <p>PROM collection on WhatsApp inverts the problem. The instrument arrives in a thread the individual already has open, from a clinic they already recognise, at a moment chosen relative to their procedure rather than to an administrative calendar.</p>
+        <p>Three properties matter more than the channel itself:</p>
+        <ul>
+          <li><strong>No credential barrier.</strong> No portal account, no password reset, no app install between the individual and the question.</li>
+          <li><strong>Conversational completion.</strong> Instruments can be asked one item at a time rather than as a wall of a form, which is what most drop-off is actually about.</li>
+          <li><strong>Timing anchored to the episode.</strong> Baseline before the procedure, then at the intervals the instrument specifies, scheduled automatically from the booking rather than chased by a coordinator.</li>
+        </ul>
+        <h2>Which instruments survive the channel</h2>
+        <p>Not every instrument transfers cleanly. Short, validated, numerically scored instruments work well in a conversational format. Long multi-domain instruments with complex branching, visual analogue scales, or licensed presentation requirements usually need a hosted form, with the thread used to deliver the link and chase the completion.</p>
+        <p>A workable rule: if an instrument can be asked as a sequence of plain questions without losing its validation, it belongs in the thread. If it cannot, the thread should carry the invitation and the reminders, and the form should carry the instrument. Both routes benefit from the same thing, which is that the reminder arrives somewhere the individual actually reads.</p>
+        <p>Licensing is the part teams forget. Many instruments are free for non-commercial clinical use and chargeable otherwise, and some restrict modification or reformatting entirely. That question belongs at the start of a programme, not after the first thousand responses.</p>
+        <h2>Timing, cadence, and knowing when to stop</h2>
+        <p>Collection windows are defined by the instrument and the episode, not by convenience. A joint replacement programme might take a baseline before surgery and follow at six weeks, six months and a year. A chronic care programme might run continuously at a lower frequency.</p>
+        <p>What automation adds is that the schedule is computed from the booking record rather than maintained by hand, so the window does not move because a coordinator was on leave.</p>
+        <p>Equally important is restraint. An automated system that keeps asking after an individual has declined, or after a window has closed, converts a measurement programme into a nuisance and damages the channel that the rest of the clinical relationship depends on. Escalation limits and a working opt-out are part of the design, not an afterthought.</p>
+        <h2>Outsourced PROMs collection versus running it in-house</h2>
+        <p>Organisations generally choose between a coordinator chasing responses, an outsourced collection service, or an automated layer on an existing channel. The honest comparison is in cost per completed response and in what happens to the data afterwards.</p>
+        <p>Coordinator-led collection produces good quality and does not scale. Outsourced collection scales and introduces a second organisation into the patient relationship, which matters more in healthcare than in most sectors. Automated collection on an owned channel scales and keeps the relationship, provided the escalation path to a human is real.</p>
+        <p>The decision usually turns on whether the response data has to flow back into clinical systems. If outcomes are being measured to satisfy a contract, a report is enough. If they are being measured to change care, the data has to land in the record the clinician is already looking at.</p>
+        <h2>How AnyHealth handles it</h2>
+        <p>AnyHealth schedules PROM collection from the booking itself, delivers instruments in the same WhatsApp thread the individual already uses for booking and reminders, and writes responses back through the same API integration that carries the rest of the record. Collection sits alongside medication adherence check-ins and remote monitoring rather than running as a separate programme with a separate chase list.</p>
+        <p>The assistant operates with guarded context throughout: it collects what the instrument asks for, declines clinical questions outside its scope, and escalates anything urgent to clinical staff rather than attempting an answer. Patient data stays at rest in ap-southeast-1 (Singapore).</p>
+        <p>Measure the workflow against an agreed baseline: appointment requests captured correctly, changes confirmed by the clinic, staff time spent and follow-up responses. Publish outcome figures only with the evaluation period, cohort, method and approval. The sample conversations do not establish these results.</p>
+        </div>
+</div></article><section class="border-t border-navy-100 bg-navy-50/40 py-16 sm:py-20">
+      <div class="container-site max-w-3xl">
+        <h2 class="h2-section text-center">Common questions</h2>
+        <div class="mt-10 space-y-4">
+          <details class="faq card !p-0">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 p-6 text-lg font-bold text-navy-900">What is PROM collection automation?<span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sage-100 text-sage-700">+</span></summary>
+            <p class="px-6 pb-6 leading-relaxed text-navy-700">Automating the scheduling, delivery, reminding and recording of patient-reported outcome measures, so instruments go out at the windows the measure specifies and responses land in clinical systems without a coordinator chasing each one by hand.</p>
+          </details>
+          <details class="faq card !p-0">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 p-6 text-lg font-bold text-navy-900">What response rate is realistic for PROMs on WhatsApp?<span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sage-100 text-sage-700">+</span></summary>
+            <p class="px-6 pb-6 leading-relaxed text-navy-700">It depends on the instrument length, the episode and how well the timing is anchored, so any single figure should be treated carefully. What consistently moves the rate is removing the credential barrier and asking at a moment tied to the individual's own care rather than to an administrative calendar. Evaluate response rates against a defined baseline, instrument, cohort and period. No representative AnyHealth outcome is established by the public demonstration.</p>
+          </details>
+          <details class="faq card !p-0">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 p-6 text-lg font-bold text-navy-900">Can PROMs be collected without a patient portal?<span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sage-100 text-sage-700">+</span></summary>
+            <p class="px-6 pb-6 leading-relaxed text-navy-700">Yes. The portal exists to authenticate and to host the form. On a messaging channel the individual is already identified by the thread, and short validated instruments can be asked conversationally. Longer or licensed instruments can still use a hosted form, with the thread carrying the invitation and the reminders.</p>
+          </details>
+          <details class="faq card !p-0">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 p-6 text-lg font-bold text-navy-900">Does outsourced PROMs collection make sense?<span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sage-100 text-sage-700">+</span></summary>
+            <p class="px-6 pb-6 leading-relaxed text-navy-700">It scales better than a coordinator and introduces a third party into the patient relationship, which carries more weight in healthcare than in most sectors. The deciding question is usually whether responses need to flow back into clinical systems to change care, or only into a report to satisfy a contract.</p>
+          </details>
+          <details class="faq card !p-0">
+            <summary class="flex cursor-pointer items-center justify-between gap-4 p-6 text-lg font-bold text-navy-900">Which PROM instruments work in a messaging thread?<span class="faq-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sage-100 text-sage-700">+</span></summary>
+            <p class="px-6 pb-6 leading-relaxed text-navy-700">Short, validated, numerically scored instruments transfer well. Long multi-domain instruments with complex branching, visual scales or licensed presentation requirements usually need a hosted form. Instrument licensing should be settled before a programme starts, not after.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    </main>
+<!-- @include partials/footer.html -->
+</body></html>
