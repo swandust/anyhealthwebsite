@@ -5,7 +5,7 @@ for (const reader of document.querySelectorAll<HTMLElement>('[data-edition]')) {
   const slides = Array.from(track.children) as HTMLElement[];
   const prev = reader.querySelector<HTMLButtonElement>('[data-prev]')!;
   const next = reader.querySelector<HTMLButtonElement>('[data-next]')!;
-  const count = reader.querySelector<HTMLElement>('[data-count]')!;
+  const count = reader.querySelector<HTMLElement>('[data-slide-count]')!;
   let current = 0;
   function sync() {
     current = Math.max(0, Math.min(slides.length - 1, Math.round(track.scrollLeft / track.clientWidth)));

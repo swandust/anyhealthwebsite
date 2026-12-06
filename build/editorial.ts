@@ -37,7 +37,7 @@ function gallery(story: (typeof stories)[number]) {
     <div class="edition-track" id="edition-track" tabindex="0" role="region" aria-label="Scrollable slides">${slides}</div>
     <nav class="edition-controls" aria-label="Slide navigation" hidden>
       <button type="button" data-prev aria-label="Previous slide" aria-controls="edition-track">←</button>
-      <span data-count aria-live="polite" aria-atomic="true">1 / ${story.slides.length}</span>
+      <span data-slide-count aria-live="polite" aria-atomic="true">1 / ${story.slides.length}</span>
       <button type="button" data-next aria-label="Next slide" aria-controls="edition-track">→</button>
     </nav>
     <details class="edition-text"><summary>Slide text, sources and image credits</summary>
