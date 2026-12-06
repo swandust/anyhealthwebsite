@@ -3,34 +3,34 @@
     "id": "nuhs-value-based-care",
     "article": "prom-collection-automation",
     "route": "prom-collection-automation",
-    "title": "18,225 hospital bed days saved",
+    "title": "What does a saved bed day mean at home?",
     "region": "Singapore",
     "topic": "Value-based care · Sep 2026",
     "takeaway": "A saved bed day means more when we also ask how it felt to recover at home. I’d like to see patient experience and resource use discussed together.",
     "slides": [
       {
-        "title": "18,225 hospital bed days saved",
-        "text": "Singapore / Value-based care · Sep 2026 18,225 hospital bed days saved What Singapore’s NUHS reported after a decade of measuring outcomes and resource use together. National University Hospital, Singapore"
+        "title": "What does a saved bed day mean at home?",
+        "text": "Singapore / Value-based care · Sep 2026 What does a saved bed day mean at home? Singapore’s NUHS reports 18,225 hospital bed days saved in a decade. National University Hospital, Singapore"
       },
       {
         "title": "What NUHS reported",
-        "text": "The numbers What NUHS reported 300,000+ patients reached across the decade 18,225 hospital bed days saved S$13m+ in reported annual cost avoidance These are NUHS programme figures. The patient reach and bed days describe the decade. The cost estimate is annual."
+        "text": "The numbers What NUHS reported 300,000+ patients reached across the decade 18,225 hospital bed days saved S$13m+ in reported annual cost avoidance A hospital counts the bed day. A patient might remember the first night they got to sleep in their own room."
       },
       {
         "title": "What happened when hospital care went home",
-        "text": "Inside the source What happened when hospital care went home 87% completed their course of care at home 9.3% 30-day readmission >95% would recommend the service NUHS@Home figures cover May 2022 to June 2026. They describe the programme’s patients and carry no comparison with ward care."
+        "text": "Inside the source What happened when hospital care went home 87% completed their course of care at home 9.3% 30-day readmission >95% would recommend the service NUHS@Home asked patients whether they would recommend the service. That gives families a voice in how success is judged."
       },
       {
         "title": "Stroke recovery includes what patients feel",
-        "text": "What this looks like in care Stroke recovery includes what patients feel 01 39.4% Anxiety symptoms 02 31.5% Pain interference 03 26.8% Depressive symptoms Selected PROM findings among young adult stroke survivors in the NUHS report. Compare these signals with function and readmissions when reviewing the pathway."
+        "text": "What this looks like in care Stroke recovery includes what patients feel 01 39.4% Anxiety symptoms 02 31.5% Pain interference 03 26.8% Depressive symptoms"
       },
       {
-        "title": "Run a value review for one pathway",
-        "text": "Try it in your clinic Run a value review for one pathway 01 Choose the group Define the patient cohort and the period from intake through follow-up. 02 Pair impact with resources Show change in a suitable outcome alongside visits, staff time or costs. 03 Count the missing responses Put the number with paired outcomes next to the eligible patient count. Which outcome would tell you that the change mattered to patients?"
+        "title": "What recovery looks like on a Tuesday",
+        "text": "The patient’s perspective What recovery looks like on a Tuesday 01 Getting around Walking to the kitchen can matter as much to a patient as a score on a chart. 02 Being heard A check-in gives someone a chance to mention pain that barely came up at discharge. 03 Getting a reply When a patient reports a setback, the next conversation matters as much as the questionnaire."
       },
       {
         "title": "Collecting patient-reported outcomes",
-        "text": "AnyHealth in practice Send a recovery check-in How AnyHealth helps Send and collect an agreed check-in for staff review. How to start Bring one rehab pathway, one approved measure and a sample follow-up date to a demo. Recovery team Fictional demo conversation Hi Mei, your care team asked for a recovery check-in. Can you complete it today? Tomorrow after 7, can? I’ll keep tomorrow evening as your preference for the team to review. Link in bio to read more Collecting patient-reported outcomes anyhealth.asia/blog/prom-collection-automation"
+        "text": "AnyHealth in practice Send a recovery check-in Where AnyHealth fits AnyHealth can send a recovery check-in at home and bring the reply back to the care team. Recovery team Fictional demo conversation Hi Mei, your care team asked for a recovery check-in. Can you complete it today? Tomorrow after 7, can? I’ll keep tomorrow evening as your preference for the team to review. Link in bio to read more Collecting patient-reported outcomes anyhealth.asia/blog/prom-collection-automation"
       }
     ],
     "sources": [
@@ -51,34 +51,34 @@
     "id": "malaysia-electronic-medical-records",
     "article": "industry-voices-dr-junaidi-ismail",
     "route": "industry-voices-dr-junaidi-ismail",
-    "title": "RM1 billion for electronic medical records",
+    "title": "Can a medical record follow the patient?",
     "region": "Malaysia",
     "topic": "Digital health · Oct 2026",
     "takeaway": "The test of a shared record comes at handover. Can the next team see why the patient is coming, and does the patient know who will call?",
     "slides": [
       {
-        "title": "RM1 billion for electronic medical records",
-        "text": "Malaysia / Digital health · Oct 2026 RM1 billion for electronic medical records Malaysia’s Budget 2027 speech set out an MCMC investment to accelerate the nationwide project. Klinik Kesihatan Tanglin, Kuala Lumpur"
+        "title": "Can a medical record follow the patient?",
+        "text": "Malaysia / Digital health · Oct 2026 Can a medical record follow the patient? Malaysia’s Budget 2027 sets out RM1 billion for electronic medical records. Klinik Kesihatan Tanglin, Kuala Lumpur"
       },
       {
         "title": "Digital access is already in use",
-        "text": "The numbers Digital access is already in use 2.88m MySejahtera appointment slots used 573 facilities offering Virtual Clinic services ~299,000 Virtual Clinic consultations recorded Malaysia MOH’s 2025 report also puts slot utilisation at 18%. These are separate service measures, before the October 2026 EMR announcement."
+        "text": "The numbers Digital access is already in use 2.88m MySejahtera appointment slots used 573 facilities offering Virtual Clinic services ~299,000 Virtual Clinic consultations recorded RM1 billion is the investment. Will patients still have to tell their story twice?"
       },
       {
         "title": "What the funding announcement covers",
-        "text": "Inside the source What the funding announcement covers RM1bn planned MCMC investment in electronic medical records The goal A single longitudinal record for each individual. The work Being able to trace what was requested, when it was sent and who received it. Budget 2027 speech, paragraphs 85 and 87. Funding commitments and deployed coverage are different milestones."
+        "text": "Inside the source What the funding announcement covers RM1bn planned MCMC investment in electronic medical records The goal A single longitudinal record for each individual. The work Being able to trace what was requested, when it was sent and who received it. RM1 billion buys an opportunity to connect records. What a patient feels is whether the receiving team knows why they are there."
       },
       {
         "title": "A record has to reach someone",
-        "text": "What this looks like in care A record has to reach someone 01 Capture Record the reason, destination, requester and what the next team needs. 02 Share Use an approved route. Make required fields and access permissions explicit. 03 Acknowledge Show whether the recipient received the request and who handles a delay. The budget announced investment and a one-person, one-record direction. Each facility still needs to work through deployment, data and access rules."
+        "text": "What this looks like in care A record has to reach someone 01 Capture Record the reason, destination, requester and what the next team needs. 02 Share Use an approved route. Make required fields and access permissions explicit. 03 Acknowledge Show whether the recipient received the request and who handles a delay."
       },
       {
-        "title": "Trace one referral from end to end",
-        "text": "Try it in your clinic Trace one referral from end to end 01 Choose the seam Pick a GP-to-physio referral or an onward service request between branches. 02 Run a fictional case Ask each team what they can see, what they still need, and where they assign it. 03 Time the acknowledgement Track when it was sent, received, acknowledged and acted on. The first useful result is knowing who owns the handover."
+        "title": "Where a referral can go quiet",
+        "text": "The patient’s perspective Where a referral can go quiet 01 At the first clinic The doctor explains why a specialist should see the patient. The patient leaves expecting a call. 02 At the next clinic Someone needs to receive the request and offer a time the patient can make. 03 Back at home Even a short message saying who will call next can spare the patient a morning ringing both desks."
       },
       {
         "title": "Connecting the spaces between care",
-        "text": "AnyHealth in practice Pass on a referral How AnyHealth helps Keep the destination and status visible for an approved booking or referral request. How to start Show us one sample referral. Map the approved fields and staff roles before connecting any system. Clinic handover Fictional demo conversation My GP asked me to arrange physio in PJ. Can I request next Tuesday? Yes. Which part of PJ and what time suits you? SS2, after 5 if got. I’ll include SS2 and after 5 pm in your request. The receiving team will confirm. Link in bio to read more Connecting the spaces between care anyhealth.asia/blog/industry-voices-dr-junaidi-ismail"
+        "text": "AnyHealth in practice Pass on a referral Where AnyHealth fits AnyHealth can route a referral question to the right team and keep the patient updated. Clinic handover Fictional demo conversation My GP asked me to arrange physio in PJ. Can I request next Tuesday? Yes. Which part of PJ and what time suits you? SS2, after 5 if got. I’ll include SS2 and after 5 pm in your request. The receiving team will confirm. Link in bio to read more Connecting the spaces between care anyhealth.asia/blog/industry-voices-dr-junaidi-ismail"
       }
     ],
     "sources": [
@@ -103,34 +103,34 @@
     "id": "sgh-knee-recovery",
     "article": "prom-collection-automation",
     "route": "prom-collection-automation/sgh-knee-recovery",
-    "title": "95.7% reported better knee function",
+    "title": "What does a better knee feel like?",
     "region": "Singapore",
     "topic": "Patient-reported outcomes · 2025 cohort",
     "takeaway": "I like the question behind the Oxford Knee Score: what feels easier in everyday life? The patients who miss a follow-up deserve our attention too.",
     "slides": [
       {
-        "title": "95.7% reported better knee function",
-        "text": "Singapore / Patient-reported outcomes · 2025 cohort 95.7% reported better knee function Singapore General Hospital measured recovery before surgery and again at six months. Singapore General Hospital"
+        "title": "What does a better knee feel like?",
+        "text": "Singapore / Patient-reported outcomes · 2025 cohort What does a better knee feel like? At Singapore General Hospital, 95.7% of 1,580 patients with paired scores reported better knee function. Singapore General Hospital"
       },
       {
         "title": "How the 1,580 patients reported change",
-        "text": "The numbers How the 1,580 patients reported change 95.7% 95.7% Improved knee function 0.8% No change 3.5% Worsened knee function SGH reports these results for people with paired Oxford Knee Scores after first-time replacement of one knee, January–December 2025."
+        "text": "The numbers How the 1,580 patients reported change 95.7% 95.7% Improved knee function 0.8% No change 3.5% Worsened knee function For someone who wants to use the stairs again, a change in everyday function is a result worth asking about."
       },
       {
         "title": "The detail behind 95.7%",
-        "text": "Inside the source The detail behind 95.7% 1,580 patients with a baseline and six-month outcome score One knee Primary unilateral knee replacement only. Two scores Oxford Knee Score before surgery and again six months later. SGH, January to December 2025 cohort. Keep the number with paired scores visible when sharing your own recovery data."
+        "text": "Inside the source The detail behind 95.7% 1,580 patients with a baseline and six-month outcome score One knee Primary unilateral knee replacement only. Two scores Oxford Knee Score before surgery and again six months later. The six-month comparison comes from the same 1,580 people answering twice. That second reply makes the change visible."
       },
       {
         "title": "One score captures everyday function",
-        "text": "What this looks like in care One score captures everyday function 01 Before surgery Establish a baseline using the Oxford Knee Score, a validated measure of knee pain and function. 02 At six months Repeat the same questionnaire. The score helps put the patient's experience beside examination findings. 03 Who’s missing? The published distribution covers people with both scores. Track coverage before comparing results across groups. These are SGH cohort results. A clinic can apply the measurement approach to another pathway with a suitable instrument."
+        "text": "What this looks like in care One score captures everyday function 01 Before surgery Establish a baseline using the Oxford Knee Score, a validated measure of knee pain and function. 02 At six months Repeat the same questionnaire. The score helps put the patient's experience beside examination findings. 03 Who’s missing? The published distribution covers people with both scores. Track coverage before comparing results across groups."
       },
       {
-        "title": "Pick one care pathway",
-        "text": "Try it in your clinic Pick one care pathway 01 Choose a meaningful outcome Ask what patients want to be able to do again and choose a validated measure for the pathway. 02 Set two dates Record when the baseline and follow-up should happen, including a follow-up window. 03 Check who responds Review paired-score coverage alongside the outcome and retain a route to talk to staff. Keep numerator and denominator together when presenting results."
+        "title": "Whose recovery makes it into the picture?",
+        "text": "The patient’s perspective Whose recovery makes it into the picture? 01 The patient who replies Their second score gives the team a view of life after surgery. 02 The patient who needs help A phone call or an approved translation may make the questionnaire easier to complete. 03 The patient who goes quiet Silence leaves a gap. It tells the team very little about how that person is walking."
       },
       {
         "title": "Collecting patient-reported outcomes",
-        "text": "AnyHealth in practice Collect a six-month score How AnyHealth helps Send the clinic’s approved questionnaire on the agreed schedule and present replies for review. How to start Choose one instrument and a six-month check-in scenario. Run both views with a fictional patient. Ortho follow-up Fictional demo conversation Hi Farah, your rehab team has a questionnaire for your six-month review. Can I finish it later today? Of course. Here’s the clinic’s questionnaire link. I can also ask the team to call you. Link in bio to read more Collecting patient-reported outcomes anyhealth.asia/blog/prom-collection-automation"
+        "text": "AnyHealth in practice Collect a six-month score Where AnyHealth fits AnyHealth can send the clinic’s six-month questionnaire and flag replies for staff review. Ortho follow-up Fictional demo conversation Hi Farah, your rehab team has a questionnaire for your six-month review. Can I finish it later today? Of course. Here’s the clinic’s questionnaire link. I can also ask the team to call you. Link in bio to read more Collecting patient-reported outcomes anyhealth.asia/blog/prom-collection-automation"
       }
     ],
     "sources": [
@@ -151,34 +151,34 @@
     "id": "singapore-nehr-deadlines",
     "article": "industry-voices-dr-junaidi-ismail",
     "route": "industry-voices-dr-junaidi-ismail/singapore-nehr-deadlines",
-    "title": "Three deadlines for Singapore’s shared record",
+    "title": "Will I have to bring my results again?",
     "region": "Singapore",
     "topic": "Health Information Act · Nov 2026 guidance",
     "takeaway": "A patient asking whether to bring their results deserves an answer their front desk can give with confidence.",
     "slides": [
       {
-        "title": "Three deadlines for Singapore’s shared record",
-        "text": "Singapore / Health Information Act · Nov 2026 guidance Three deadlines for Singapore’s shared record GPs, specialists, dentists and other providers have different contribution timelines under the HIA. Kallang Polyclinic, Singapore"
+        "title": "Will I have to bring my results again?",
+        "text": "Singapore / Health Information Act · Nov 2026 guidance Will I have to bring my results again? Singapore’s shared-record rollout gives different providers different deadlines. Kallang Polyclinic, Singapore"
       },
       {
         "title": "Start dates by service type",
-        "text": "The numbers Start dates by service type Sep 2027 GPs, acute and community hospitals, clinical and radiology labs, nuclear medicine Sep 2028 Specialists, nursing homes, contingency care and renal dialysis Mar 2030 Dental, ambulatory surgery, assisted reproduction and retail pharmacy The Health Information Act sets the framework. Use the official schedule for your licence and service type."
+        "text": "The numbers Start dates by service type Sep 2027 GPs, acute and community hospitals, clinical and radiology labs, nuclear medicine Sep 2028 Specialists, nursing homes, contingency care and renal dialysis Mar 2030 Dental, ambulatory surgery, assisted reproduction and retail pharmacy The dates matter to providers. What patients notice is whether the next clinician can find the information they need."
       },
       {
         "title": "Onboarding has its own budget",
-        "text": "Inside the source Onboarding has its own budget S$45m maximum set aside for the NEHR Connect Grant 4 years The funding period described by Singapore MOH. Provider systems The grant is intended to help providers get ready to onboard and contribute. Eligibility and funding details come from MOH. Check the implementation schedule separately for your licence."
+        "text": "Inside the source Onboarding has its own budget S$45m maximum set aside for the NEHR Connect Grant 4 years The funding period described by Singapore MOH. Provider systems The grant is intended to help providers get ready to onboard and contribute. Connecting a clinic involves software, permissions and staff who can explain what happens to the record."
       },
       {
         "title": "Who can see what?",
-        "text": "What this looks like in care Who can see what? 01 NEHR The shared record contains key health information such as prescribed medicines, selected test results and discharge summaries. 02 Provider record Your detailed clinical notes and complete encounter history remain in the provider record. Required contributions differ by service. 03 Care staff Only authorised professionals involved in direct care can access NEHR within the relevant rules. Patient access controls and safety exceptions are explained in the official guidance."
+        "text": "What this looks like in care Who can see what? 01 NEHR The shared record contains key health information such as prescribed medicines, selected test results and discharge summaries. 02 Provider record Your detailed clinical notes and complete encounter history remain in the provider record. Required contributions differ by service. 03 Care staff Only authorised professionals involved in direct care can access NEHR within the relevant rules."
       },
       {
-        "title": "Review your next patient handover",
-        "text": "Try it in your clinic Review your next patient handover 01 Ask your HIMS partner Identify your service’s deadline and confirm its HIA-compliant system requirements. 02 Set role permissions Decide who handles the patient conversation and who checks the clinical record. 03 Write the patient reply Explain what a clinician can check and what the patient should bring to the visit. Keep appointment status, referral status and clinical access as separate fields."
+        "title": "One question at the front desk",
+        "text": "The patient’s perspective One question at the front desk 01 Before the visit A patient asks if last week’s results will be available. 02 At reception Staff can explain what to bring and pass record-access questions to the care team. 03 In the consultation The clinician can check the relevant information and ask what has changed since the last visit."
       },
       {
         "title": "Connecting the spaces between care",
-        "text": "AnyHealth in practice Route a records question How AnyHealth helps Route agreed administrative follow-up with a named destination and review status. How to start Map a fictional appointment request across two services. Review record permissions separately with your provider. Care coordination Fictional demo conversation I saw another clinic last week. Do I need to bring the results? Bring any copy you have. I’ll send your question to the care team. Okay. Can I request Tuesday morning? Tuesday morning is noted. The clinic will confirm your visit. Link in bio to read more Connecting the spaces between care anyhealth.asia/blog/industry-voices-dr-junaidi-ismail"
+        "text": "AnyHealth in practice Route a records question Where AnyHealth fits AnyHealth can pass a records question to clinic staff before the patient makes the trip. Care coordination Fictional demo conversation I saw another clinic last week. Do I need to bring the results? Bring any copy you have. I’ll send your question to the care team. Okay. Can I request Tuesday morning? Tuesday morning is noted. The clinic will confirm your visit. Link in bio to read more Connecting the spaces between care anyhealth.asia/blog/industry-voices-dr-junaidi-ismail"
       }
     ],
     "sources": [
@@ -207,34 +207,34 @@
     "id": "malaysia-procedure-prices",
     "article": "whatsapp-chatbot-for-clinics-and-hospitals",
     "route": "whatsapp-chatbot-for-clinics-and-hospitals",
-    "title": "26 procedures now have price ranges",
+    "title": "What will recovery actually cost?",
     "region": "Malaysia",
     "topic": "Affordability · Jan 2026",
     "takeaway": "Before comparing two procedure prices, I’d ask what each estimate covers after discharge. Families are planning for the whole recovery.",
     "slides": [
       {
-        "title": "26 procedures now have price ranges",
-        "text": "Malaysia / Affordability · Jan 2026 26 procedures now have price ranges Malaysia’s insurance and takaful industry published reference ranges so patients can ask better questions before care. Sunway Medical Centre, Selangor"
+        "title": "What will recovery actually cost?",
+        "text": "Malaysia / Affordability · Jan 2026 What will recovery actually cost? Malaysia now publishes price ranges for 26 private healthcare services. Sunway Medical Centre, Selangor"
       },
       {
         "title": "How the guide turns claims into context",
-        "text": "The numbers How the guide turns claims into context 26 common private healthcare services covered 2024 insurance and takaful claims used as reference data Jan 2026 public release under Malaysia’s RESET strategy The guide gives indicative ranges. Individual bills can vary with complexity, fees, provider and what happens during the episode."
+        "text": "The numbers How the guide turns claims into context 26 common private healthcare services covered 2024 insurance and takaful claims used as reference data Jan 2026 public release under Malaysia’s RESET strategy Two estimates can sound similar until a family learns that one includes the follow-up visit and the other bills it separately."
       },
       {
         "title": "One procedure, three indicative ranges",
-        "text": "Inside the source One procedure, three indicative ranges RM8,800 Typical published daycare cataract bill in Kuala Lumpur and Selangor Kuala Lumpur RM7,000–12,300 Selangor RM7,400–10,600 Pulau Pinang RM6,200–8,100 RM4k RM9k RM14k Read the location, facility setting and comparison group alongside the 2024 claims figures. Ask the provider and insurer to confirm an individual estimate."
+        "text": "Inside the source One procedure, three indicative ranges RM8,800 Typical published daycare cataract bill in Kuala Lumpur and Selangor Kuala Lumpur RM7,000–12,300 Selangor RM7,400–10,600 Pulau Pinang RM6,200–8,100 RM4k RM9k RM14k Kuala Lumpur and Selangor have the same typical cataract bill in the guide. The ranges around that figure tell different stories."
       },
       {
         "title": "A range is the start of a conversation",
-        "text": "What this looks like in care A range is the start of a conversation 01 During admission Ask which professional, facility, room and procedure fees are included. 02 After discharge Check whether follow-up, rehab, medicines or tests are billed separately. 03 If the plan changes Ask what changes the estimate and check any exclusions or co-payments with your insurer. The January 2026 briefing describes ranges by location and age group, plus length-of-stay information."
+        "text": "What this looks like in care A range is the start of a conversation 01 During admission Ask which professional, facility, room and procedure fees are included. 02 After discharge Check whether follow-up, rehab, medicines or tests are billed separately. 03 If the plan changes Ask what changes the estimate and check any exclusions or co-payments with your insurer."
       },
       {
-        "title": "Compare one complete care episode",
-        "text": "Try it in your clinic Compare one complete care episode 01 Define the period Use the same episode boundaries for both estimates, from the planned assessment to the follow-up. 02 Get it in writing Ask for inclusions, exclusions and the cases where the bill may change. 03 Keep the outcome visible Track recovery or patient function alongside resource use where appropriate. Start by asking what the estimate includes and who can confirm it."
+        "title": "The questions behind the price",
+        "text": "The patient’s perspective The questions behind the price 01 Before admission A family planning time off may want to know how long the stay usually lasts. 02 At discharge Medicines, tests and the next visit can all affect what the family sets aside. 03 When plans change A named person who can explain a revised estimate gives the family somewhere to turn."
       },
       {
         "title": "WhatsApp chatbots for clinics and hospitals",
-        "text": "AnyHealth in practice Hand off a cost enquiry How AnyHealth helps Answer common fee questions using approved information, and pass case-specific estimates to staff. How to start Bring one fee sheet and an example that needs financial counselling. Test both routes. Patient estimates Fictional demo conversation Does the posted estimate include the follow-up appointment? I can share the clinic’s published inclusions. A written, case-specific estimate needs the team. Can the team check it for me? I’ll pass your question to the team for review. Link in bio to read more WhatsApp chatbots for clinics and hospitals anyhealth.asia/blog/whatsapp-chatbot-for-clinics-and-hospitals"
+        "text": "AnyHealth in practice Hand off a cost enquiry Where AnyHealth fits AnyHealth can share approved fee information and send a personal estimate request to staff. Patient estimates Fictional demo conversation Does the posted estimate include the follow-up appointment? I can share the clinic’s published inclusions. A written, case-specific estimate needs the team. Can the team check it for me? I’ll pass your question to the team for review. Link in bio to read more WhatsApp chatbots for clinics and hospitals anyhealth.asia/blog/whatsapp-chatbot-for-clinics-and-hospitals"
       }
     ],
     "sources": [
@@ -263,34 +263,34 @@
     "id": "singapore-healthcare-ai-roles",
     "article": "can-healthcare-ai-be-trusted",
     "route": "can-healthcare-ai-be-trusted",
-    "title": "Singapore named who owns healthcare AI",
+    "title": "Who puts it right when AI gets the date wrong?",
     "region": "Singapore",
     "topic": "Responsible AI · Mar 2026",
     "takeaway": "A useful test for clinic AI: give it a conflicting appointment date and see who puts it right before the patient takes leave.",
     "slides": [
       {
-        "title": "Singapore named who owns healthcare AI",
-        "text": "Singapore / Responsible AI · Mar 2026 Singapore named who owns healthcare AI AIHGle 2.0 gives developers, deploying organisations and healthcare users distinct responsibilities. Woodlands Polyclinic, Singapore"
+        "title": "Who puts it right when AI gets the date wrong?",
+        "text": "Singapore / Responsible AI · Mar 2026 Who puts it right when AI gets the date wrong? Singapore’s AI guidance puts names to the jobs behind a clinical tool. Woodlands Polyclinic, Singapore"
       },
       {
         "title": "Three jobs across the AI lifecycle",
-        "text": "The numbers Three jobs across the AI lifecycle 01 Developer: define intended use and give deployers the evaluation information they need 02 Deployer: decide if it fits the care setting, train staff and monitor performance 03 Healthcare user: verify relevant inputs and outputs in practice Human oversight is mandatory for clinical and clinical-operations use of AI under the guidance. This diagram maps roles to a fictional clinic example."
+        "text": "The numbers Three jobs across the AI lifecycle 01 Developer: define intended use and give deployers the evaluation information they need 02 Deployer: decide if it fits the care setting, train staff and monitor performance 03 Healthcare user: verify relevant inputs and outputs in practice A patient taking leave for an appointment has a practical reason to care who checks the date."
       },
       {
         "title": "Oversight is a job across the lifecycle",
-        "text": "Inside the source Oversight is a job across the lifecycle 3 roles developer, deployer and healthcare user Before launch Define intended use, test it in the care setting and train the people who will use it. After launch Monitor what happens in use and decide who investigates incidents and changing performance. Editorial summary of the role and oversight model in AIHGle 2.0. Human oversight applies to clinical and clinical-operations uses."
+        "text": "Inside the source Oversight is a job across the lifecycle 3 roles developer, deployer and healthcare user Before launch Define intended use, test it in the care setting and train the people who will use it. After launch Monitor what happens in use and decide who investigates incidents and changing performance. Giving staff the authority to correct a draft matters most when someone has already spotted a mistake."
       },
       {
         "title": "A tidy draft can still carry the wrong date",
-        "text": "What this looks like in care A tidy draft can still carry the wrong date 01 Detect A clinician compares the proposed Thursday review to the Tuesday date agreed with the patient. 02 Correct The reviewer fixes the draft before it enters the record and confirms the patient-facing next step. 03 Escalate The named owner logs a repeat fault, reviews its reach and decides whether to pause the workflow. This worked example is fictional. The role and lifecycle principles are from AIHGle 2.0."
+        "text": "What this looks like in care A tidy draft can still carry the wrong date 01 Detect A clinician compares the proposed Thursday review to the Tuesday date agreed with the patient. 02 Correct The reviewer fixes the draft before it enters the record and confirms the patient-facing next step. 03 Escalate The named owner logs a repeat fault, reviews its reach and decides whether to pause the workflow."
       },
       {
-        "title": "Rehearse one plausible mistake",
-        "text": "Try it in your clinic Rehearse one plausible mistake 01 Choose a scenario Start with a wrong branch, date or a draft that omits an important fact. 02 Name the decision maker Identify who verifies it and which staff role can stop the workflow. 03 Check the trail Record the input, draft, correction and follow-up in your agreed process. Could your team reproduce the problem and see who acted on it?"
+        "title": "A patient spots two different dates",
+        "text": "The patient’s perspective A patient spots two different dates 01 Tuesday on the card The patient notices the chat says Thursday and asks reception to check. 02 One person checks Staff can see both versions and look up the agreed appointment. 03 One clear reply The patient gets a confirmed date in time to arrange leave."
       },
       {
         "title": "Can healthcare AI be trusted?",
-        "text": "AnyHealth in practice Resolve a conflicting date How AnyHealth helps Help staff review unclear requests with the original conversation attached. How to start Bring one clear enquiry, one ambiguous message and your escalation owner to the demo. Clinic reception Fictional demo conversation My card says Tuesday, but I think the chat says Thursday. Thanks for flagging it. I’ll ask the clinic to check both details. Can someone confirm before I take leave? Yes. Your request is waiting for staff confirmation. Link in bio to read more Can healthcare AI be trusted? anyhealth.asia/blog/can-healthcare-ai-be-trusted"
+        "text": "AnyHealth in practice Resolve a conflicting date Where AnyHealth fits AnyHealth can hand a conflicting booking date to reception with the original chat attached. Clinic reception Fictional demo conversation My card says Tuesday, but I think the chat says Thursday. Thanks for flagging it. I’ll ask the clinic to check both details. Can someone confirm before I take leave? Yes. Your request is waiting for staff confirmation. Link in bio to read more Can healthcare AI be trusted? anyhealth.asia/blog/can-healthcare-ai-be-trusted"
       }
     ],
     "sources": [
@@ -311,34 +311,34 @@
     "id": "malaysia-lung-screening",
     "article": "industry-voices-dr-rokeshwar-hari-dass",
     "route": "industry-voices-dr-rokeshwar-hari-dass",
-    "title": "Malaysia is expanding AI-assisted lung screening",
+    "title": "What happens after an abnormal lung screen?",
     "region": "Malaysia",
     "topic": "AI-assisted screening · Sep 2026 update",
     "takeaway": "Early detection creates the opportunity. Follow-through is what helps make it count.",
     "slides": [
       {
-        "title": "Malaysia is expanding AI-assisted lung screening",
-        "text": "Malaysia / AI-assisted screening · Sep 2026 update Malaysia is expanding AI-assisted lung screening The Health Minister announced a target of 902 clinics by year-end. LungShield is a separate programme reaching traffic police. Prince Court Medical Centre, Kuala Lumpur"
+        "title": "What happens after an abnormal lung screen?",
+        "text": "Malaysia / AI-assisted screening · Sep 2026 update What happens after an abnormal lung screen? Malaysia’s LungShield programme aims to reach 10,000 traffic police officers. Prince Court Medical Centre, Kuala Lumpur"
       },
       {
         "title": "A national target and a dedicated programme",
-        "text": "The numbers A national target and a dedicated programme 902 clinics Public clinic AI screening target announced in September 10,000 officers Traffic police included in the initial LungShield plan 18 hospitals IHH Malaysia sites in the LungShield network The 902 clinics are a year-end target. The other two figures describe LungShield’s announced scope. All three figures describe deployment plans, with patient outcomes still to be measured."
+        "text": "The numbers A national target and a dedicated programme 902 clinics Public clinic AI screening target announced in September 10,000 officers Traffic police included in the initial LungShield plan 18 hospitals IHH Malaysia sites in the LungShield network A scan can flag a concern. For the person going home, the immediate question is who will call to explain it."
       },
       {
         "title": "Who LungShield is designed to reach",
-        "text": "Inside the source Who LungShield is designed to reach 10,000 traffic police officers in the initial phase Who is involved Malaysia MOH, Royal Malaysia Police and IHH Healthcare Malaysia, with support from the National Cancer Society Malaysia. Why traffic police The launch highlighted prolonged occupational exposure to vehicle emissions and airborne particles. LungShield launched in May 2026. The figure describes the planned first cohort. The September public-clinic target covers a separate effort."
+        "text": "Inside the source Who LungShield is designed to reach 10,000 traffic police officers in the initial phase Who is involved Malaysia MOH, Royal Malaysia Police and IHH Healthcare Malaysia, with support from the National Cancer Society Malaysia. Why traffic police The launch highlighted prolonged occupational exposure to vehicle emissions and airborne particles. Traffic police spend hours around vehicle emissions. LungShield brings screening to a group whose exposure is part of the working day."
       },
       {
         "title": "What happens after the screening?",
-        "text": "What this looks like in care What happens after the screening? 01 Screen MOH includes chest X-rays with or without AI support among the possible screening tests. 02 Record The circular calls for recording screening results, referrals and diagnoses in NALURY, the national lung health registry. 03 Follow up Assign the patient’s next step under the clinical pathway and track whether it was completed. The 2026 circular describes Malaysia’s national initiative. The follow-up workflow on the next page is an example for a clinic."
+        "text": "What this looks like in care What happens after the screening? 01 Screen MOH includes chest X-rays with or without AI support among the possible screening tests. 02 Record The circular calls for recording screening results, referrals and diagnoses in NALURY, the national lung health registry. 03 Follow up Assign the patient’s next step under the clinical pathway and track whether it was completed."
       },
       {
-        "title": "Close the loop for one screening group",
-        "text": "Try it in your clinic Close the loop for one screening group 01 Define the cohort List people due for a planned review in the same time window. 02 Record the next action Check if the patient was reached, asked for a new time or completed the follow-up. 03 Review the gap Measure reviews completed on time divided by reviews due. Ask about repeated access barriers. Keep the screening result, referral and completed follow-up visible as separate steps."
+        "title": "The days after the scan",
+        "text": "The patient’s perspective The days after the scan 01 Waiting for an explanation A patient needs to know which care team will discuss the result. 02 Waiting for a referral A referral is useful to the patient when the next team receives it and offers a visit. 03 When the time won’t work Being able to request another appointment can keep a missed call from becoming a missed review."
       },
       {
         "title": "The care after a screening",
-        "text": "AnyHealth in practice Follow up after screening How AnyHealth helps Send agreed follow-up reminders and route replies to the staff team that handles the review. How to start Pick one screening follow-up list and one owner. Use fictional records to test the queue. Screening follow-up Fictional demo conversation Hi Encik Rahim, the clinic asked us to remind you about your planned screening review. Jumaat tak boleh. Monday morning ada? I’ll ask reception to check Monday morning and confirm with you. Link in bio to read more The care after a screening anyhealth.asia/blog/industry-voices-dr-rokeshwar-hari-dass"
+        "text": "AnyHealth in practice Follow up after screening Where AnyHealth fits AnyHealth can remind patients about a review and route requests for a new time. Early detection creates the opportunity. Follow-through is what helps make it count. Screening follow-up Fictional demo conversation Hi Encik Rahim, the clinic asked us to remind you about your planned screening review. Jumaat tak boleh. Monday morning ada? I’ll ask reception to check Monday morning and confirm with you. Link in bio to read more The care after a screening anyhealth.asia/blog/industry-voices-dr-rokeshwar-hari-dass"
       }
     ],
     "sources": [
@@ -349,10 +349,6 @@
       {
         "label": "Health Minister, reported by Bernama · 14 Sep 2026",
         "url": "https://www.bernama.com/en/general/news.php?id=2607326"
-      },
-      {
-        "label": "Malaysia MOH · Circular 22/2026, lung screening",
-        "url": "https://www.moh.gov.my/images/04-penerbitan/garis-panduan-kkm/bahagian-kawalan-penyakit/SURAT_PEKELILING_KPK_BIL_22_2026_PELAKSANAAN_SARINGAN_PARU-PARU_DI_BAWAH_INISIATIF_KESIHATAN_PARU-PARU_KEBANGSAAN.pdf#page=3"
       }
     ],
     "credits": [
@@ -367,34 +363,34 @@
     "id": "singapore-agentsea",
     "article": "healthcare-ai-2026-chatbots-to-ai-agents",
     "route": "healthcare-ai-2026-chatbots-to-ai-agents",
-    "title": "12,000+ agents built in public healthcare",
+    "title": "Why are healthcare staff building their own AI agents?",
     "region": "Singapore",
     "topic": "Agentic AI · Aug 2026",
     "takeaway": "The roster example from AgentSea stood out to me. Ask the people doing the work which task they would gladly stop doing twice.",
     "slides": [
       {
-        "title": "12,000+ agents built in public healthcare",
-        "text": "Singapore / Agentic AI · Aug 2026 12,000+ agents built in public healthcare Singapore’s Synapxe opened AgentSea to public healthcare professionals. The launch numbers show experimentation at scale. Khoo Teck Puat Hospital, Singapore"
+        "title": "Why are healthcare staff building their own AI agents?",
+        "text": "Singapore / Agentic AI · Aug 2026 Why are healthcare staff building their own AI agents? Singapore’s public healthcare teams created over 12,000 agents in just over two months. Khoo Teck Puat Hospital, Singapore"
       },
       {
         "title": "AgentSea at the August announcement",
-        "text": "The numbers AgentSea at the August announcement 12,000+ agents created across public healthcare 300+ agents made shareable for other teams 2+ months since initial introduction, per Synapxe Counts describe creation and reuse activity. They do not tell us how many agents changed a care outcome."
+        "text": "The numbers AgentSea at the August announcement 12,000+ agents created across public healthcare 300+ agents made shareable for other teams 2+ months since initial introduction, per Synapxe A roster is a revealing place to start. The people who cover a shift already know which rules a scheduling tool needs to understand."
       },
       {
         "title": "A practical AgentSea case: rostering",
-        "text": "Inside the source A practical AgentSea case: rostering 300+ agents already made shareable at the August release The task Turn recurring roster rules into an agent workflow. The result reported Synapxe described reduced manual effort, rostering errors and prep time in one example. Synapxe’s launch example is an operational report. It gives no quantified effect on clinical outcomes."
+        "text": "Inside the source A practical AgentSea case: rostering 300+ agents already made shareable at the August release The task Turn recurring roster rules into an agent workflow. The result reported Synapxe described reduced manual effort, rostering errors and prep time in one example. A recurring roster gives staff a concrete way to judge an agent. Does it handle the change that used to mean rebuilding the day by hand?"
       },
       {
         "title": "Separate the four permissions",
-        "text": "What this looks like in care Separate the four permissions 01 Read Allow only the data and tools needed for the task. 02 Draft Show the proposed message, recipient and intended update. 03 Approve Give the authorised clinic user a chance to check or change it. 04 Log Record the action, the reviewer and what actually happened. Synapxe describes approved connectors and audit logs. The booking diagram is a fictional clinic example."
+        "text": "What this looks like in care Separate the four permissions 01 Read Allow only the data and tools needed for the task. 02 Draft Show the proposed message, recipient and intended update. 03 Approve Give the authorised clinic user a chance to check or change it. 04 Log Record the action, the reviewer and what actually happened."
       },
       {
-        "title": "Pilot one administrative action",
-        "text": "Try it in your clinic Pilot one administrative action 01 Pick a low-risk task Start with preparing a routine appointment request with a fictional patient. 02 Check the approval boundary Confirm which actions need an authorised staff member to say yes. 03 Review the record Reconstruct the proposed action, approver, time and final status. A sent request is a different state from a confirmed appointment."
+        "title": "What a roster and a booking have in common",
+        "text": "The patient’s perspective What a roster and a booking have in common 01 Someone knows the local rules The person doing the work knows which branch, role or shift can accept the request. 02 Someone checks the exception A staff member can catch a proposed change that looks fine on paper but will fail in practice. 03 Someone needs confirmation The colleague covering the shift and the patient waiting for a visit both need a definite answer."
       },
       {
         "title": "From chatbots to AI agents",
-        "text": "AnyHealth in practice Prepare a booking request How AnyHealth helps Prepare booking requests through an enabled connection under the clinic’s rules. How to start Pick one approved service. Run a fictional request and check confirmation and permissions with the clinic team. Physio bookings Fictional demo conversation Can you arrange physio in Clementi next Monday? I can prepare a request. Morning or afternoon? After 3 pm, please. Request prepared for the clinic to review. Your appointment isn’t confirmed yet. Link in bio to read more From chatbots to AI agents anyhealth.asia/blog/healthcare-ai-2026-chatbots-to-ai-agents"
+        "text": "AnyHealth in practice Prepare a booking request Where AnyHealth fits AnyHealth can prepare a booking request and leave confirmation with the clinic. Physio bookings Fictional demo conversation Can you arrange physio in Clementi next Monday? I can prepare a request. Morning or afternoon? After 3 pm, please. Request prepared for the clinic to review. Your appointment isn’t confirmed yet. Link in bio to read more From chatbots to AI agents anyhealth.asia/blog/healthcare-ai-2026-chatbots-to-ai-agents"
       }
     ],
     "sources": [
@@ -419,34 +415,34 @@
     "id": "malaysia-patient-reported-outcomes",
     "article": "prom-collection-automation",
     "route": "prom-collection-automation/malaysia-patient-reported-outcomes",
-    "title": "What Malaysian patients tell their care teams",
+    "title": "What do Malaysian patients want teams to hear?",
     "region": "Malaysia",
     "topic": "Palliative care and cancer · 2026 evidence",
     "takeaway": "The family-anxiety findings made me think about whose voice we hear in a questionnaire, in which language, and who reads the reply.",
     "slides": [
       {
-        "title": "What Malaysian patients tell their care teams",
-        "text": "Malaysia / Palliative care and cancer · 2026 evidence What Malaysian patients tell their care teams Two 2026 studies show why listening about daily life, family worries and language matters. Hospital Selayang, Gombak"
+        "title": "What do Malaysian patients want teams to hear?",
+        "text": "Malaysia / Palliative care and cancer · 2026 evidence What do Malaysian patients want teams to hear? In four Malaysian palliative care units, family anxiety topped the list of concerns. Hospital Selayang, Gombak"
       },
       {
         "title": "What surfaced in four palliative care units",
-        "text": "The numbers What surfaced in four palliative care units 86.0% Family anxiety, among 344 respondents to the item 82.2% Poor mobility, among 332 respondents 79.5% Weakness or lack of energy, among 322 respondents 0% 50% 100% 405 patients in the 2024 cohort. Rounded rates reflect valid answers to each item. The IPOS entries included patient, staff and caregiver reports."
+        "text": "The numbers What surfaced in four palliative care units 86.0% Family anxiety, among 344 respondents to the item 82.2% Poor mobility, among 332 respondents 79.5% Weakness or lack of energy, among 322 respondents 0% 50% 100% Family anxiety was the most common concern in these assessments. A question about the person at home can change the whole conversation."
       },
       {
         "title": "Whose answers went into the data?",
-        "text": "Inside the source Whose answers went into the data? 405 patients across four Malaysian palliative care units 34.3% patient Share of assessments completed by patients themselves. 48.1% staff · 17.6% caregiver Record respondent type so the care team can interpret changes in reporting. Redrawn from Tay et al. Response totals vary by question. Baseline assessments used the Integrated Palliative care Outcome Scale."
+        "text": "Inside the source Whose answers went into the data? 405 patients across four Malaysian palliative care units 34.3% patient Share of assessments completed by patients themselves. 48.1% staff · 17.6% caregiver Record respondent type so the care team can interpret changes in reporting. Patients, caregivers and staff can each see a different part of the same day. Knowing who answered helps a clinician listen more closely."
       },
       {
         "title": "A second Malaysian study heard from 275 patients",
-        "text": "What this looks like in care A second Malaysian study heard from 275 patients 01 8 hospitals Public specialist hospitals recruited breast cancer outpatients between 2023 and 2025. 02 74.9% Completed the research questionnaire in Malay. English accounted for 14.2% and Chinese for 10.9%. 03 Two views The researchers used a general quality-of-life measure and a cancer-specific instrument to cover complementary aspects of recovery. The study was published in July 2026. It relied on convenience sampling. Use a validated language version for your own cohort."
+        "text": "What this looks like in care A second Malaysian study heard from 275 patients 01 8 hospitals Public specialist hospitals recruited breast cancer outpatients between 2023 and 2025. 02 74.9% Completed the research questionnaire in Malay. English accounted for 14.2% and Chinese for 10.9%. 03 Two views The researchers used a general quality-of-life measure and a cancer-specific instrument to cover complementary aspects of recovery."
       },
       {
-        "title": "Design for answers your team will act on",
-        "text": "Try it in your clinic Design for answers your team will act on 01 Separate purpose An outcome asks about symptoms or function. An experience question asks how clearly care was delivered. 02 Offer the right language Check approved translations, accessibility and an option for staff-assisted completion. 03 Give replies a home Tell patients who sees the response and which staff member reviews concerns. Review response rates by language and collection method to see whose voice is missing."
+        "title": "What helps a patient answer honestly?",
+        "text": "The patient’s perspective What helps a patient answer honestly? 01 A familiar language A question about daily life is easier to answer in words the patient would use at home. 02 A little help Some people want a caregiver or staff member beside them when they fill in a form. 03 A reason to reply Knowing who reads a difficult answer can make asking for help feel worthwhile."
       },
       {
         "title": "Collecting patient-reported outcomes",
-        "text": "AnyHealth in practice Offer the right language How AnyHealth helps Deliver approved follow-up questions and organise responses for staff review. How to start Bring one approved outcome measure, one experience question and your escalation owner. Sokongan pesakit Fictional demo conversation Boleh jawab dalam BM? Ya. Saya akan gunakan versi Bahasa Melayu yang disediakan oleh klinik. Kalau perlukan bantuan? Saya boleh minta pasukan klinik hubungi anda. Link in bio to read more Collecting patient-reported outcomes anyhealth.asia/blog/prom-collection-automation"
+        "text": "AnyHealth in practice Offer the right language Where AnyHealth fits AnyHealth can send approved questions in the patient’s preferred language and route replies to staff. Sokongan pesakit Fictional demo conversation Boleh jawab dalam BM? Ya. Saya akan gunakan versi Bahasa Melayu yang disediakan oleh klinik. Kalau perlukan bantuan? Saya boleh minta pasukan klinik hubungi anda. Link in bio to read more Collecting patient-reported outcomes anyhealth.asia/blog/prom-collection-automation"
       }
     ],
     "sources": [
@@ -476,34 +472,34 @@
     "id": "kpj-prom-connect",
     "article": "prom-collection-automation",
     "route": "prom-collection-automation/kpj-prom-connect",
-    "title": "Malaysia’s KPJ is scaling patient-reported outcomes",
+    "title": "Why is KPJ asking patients about life after treatment?",
     "region": "Malaysia",
     "topic": "PROM-Connect · Sep 2026 launch",
     "takeaway": "KPJ’s PROM-Connect pilot raises a practical question for every clinic: how easy is it for a patient to tell us what has changed since treatment?",
     "slides": [
       {
-        "title": "Malaysia’s KPJ is scaling patient-reported outcomes",
-        "text": "Malaysia / PROM-Connect · Sep 2026 launch Malaysia’s KPJ is scaling patient-reported outcomes PROM-Connect helps care teams collect patient-reported outcome measures (PROMs), including how patients say they feel and function. KPJ Perlis Specialist Hospital"
+        "title": "Why is KPJ asking patients about life after treatment?",
+        "text": "Malaysia / PROM-Connect · Sep 2026 launch Why is KPJ asking patients about life after treatment? Johor Specialist Hospital is the first pilot site for KPJ’s PROM-Connect. KPJ Perlis Specialist Hospital"
       },
       {
         "title": "From programme to platform",
-        "text": "The numbers From programme to platform 1 pilot Johor Specialist Hospital selected to pilot PROM-Connect 14 hospitals implementing KPJ’s PROM programme at announcement 19 hospitals implementation-readiness target by the end of 2026 Readiness is a target, not proof of a live rollout. KPJ said expansion would depend on site readiness, governance and workflows."
+        "text": "The numbers From programme to platform 1 pilot Johor Specialist Hospital selected to pilot PROM-Connect 14 hospitals implementing KPJ’s PROM programme at announcement 19 hospitals implementation-readiness target by the end of 2026 The Johor pilot gives care teams a chance to learn when patients reply and which answers deserve a conversation."
       },
       {
         "title": "What PROM-Connect puts in one place",
-        "text": "Inside the source What PROM-Connect puts in one place 3 jobs share questionnaires, schedule reminders and track replies Pilot Johor Specialist Hospital was named at the September launch. Wider programme The 14 implementing hospitals and the 19-hospital readiness target describe KPJ’s programme, alongside the pilot. Readiness, implementation and measured improvement are separate milestones. Use each term explicitly in programme reporting."
+        "text": "Inside the source What PROM-Connect puts in one place 3 jobs share questionnaires, schedule reminders and track replies Pilot Johor Specialist Hospital was named at the September launch. Wider programme The 14 implementing hospitals and the 19-hospital readiness target describe KPJ’s programme, alongside the pilot. A questionnaire sent before treatment becomes more useful when the same patient can tell the team what changed afterwards."
       },
       {
         "title": "A dashboard should show who is missing",
-        "text": "What this looks like in care A dashboard should show who is missing 01 Outcome Use a validated score and show how many eligible patients have both baseline and follow-up. 02 Completion Show the share who completed the planned review during the same window. 03 Resource use Track staff time, visits or costs per episode using your own operational data. This dashboard is an example built from the rollout’s operational lesson. It is not KPJ’s product interface."
+        "text": "What this looks like in care A dashboard should show who is missing 01 Outcome Use a validated score and show how many eligible patients have both baseline and follow-up. 02 Completion Show the share who completed the planned review during the same window. 03 Resource use Track staff time, visits or costs per episode using your own operational data."
       },
       {
-        "title": "Define a pathway the team can repeat",
-        "text": "Try it in your clinic Define a pathway the team can repeat 01 Build a denominator List eligible patients by the same inclusion criteria and date range. 02 Test in one site Agree the reminder timing, response queue and handling of missed check-ins. 03 Review before scaling Compare baseline coverage and workflow burden before bringing in more sites. Publish counts, paired-score coverage and the follow-up window alongside any average."
+        "title": "A score has a person behind it",
+        "text": "The patient’s perspective A score has a person behind it 01 Before treatment A baseline captures what feels difficult now, while the patient remembers the details. 02 After treatment Repeating the questions gives the team a way to talk about what feels easier or harder. 03 Between replies A work shift, a language preference or a missed reminder can decide whose experience gets counted."
       },
       {
         "title": "Collecting patient-reported outcomes",
-        "text": "AnyHealth in practice Complete a follow-up form How AnyHealth helps Collect agreed patient-reported responses so your team can review them with its other pathway data. How to start Bring one pathway and a few fictional cases, including one missing response, to a demo. Pathway follow-up Fictional demo conversation I sent the baseline form before treatment. Do I need to fill in this one too? This is the planned follow-up form. The same questions help your team see what changed. Can I do it after work? Yes. I’ll record your preferred reminder time for the clinic. Link in bio to read more Collecting patient-reported outcomes anyhealth.asia/blog/prom-collection-automation"
+        "text": "AnyHealth in practice Complete a follow-up form Where AnyHealth fits AnyHealth can send the follow-up form when it’s due and collect replies for the care team. Pathway follow-up Fictional demo conversation I sent the baseline form before treatment. Do I need to fill in this one too? This is the planned follow-up form. The same questions help your team see what changed. Can I do it after work? Yes. I’ll record your preferred reminder time for the clinic. Link in bio to read more Collecting patient-reported outcomes anyhealth.asia/blog/prom-collection-automation"
       }
     ],
     "sources": [
@@ -524,34 +520,34 @@
     "id": "malaysia-evening-appointments",
     "article": "whatsapp-chatbot-for-clinics-and-hospitals",
     "route": "whatsapp-chatbot-for-clinics-and-hospitals/malaysia-evening-appointments",
-    "title": "63.2% were open to an evening appointment",
+    "title": "What if clinic hours overlap your entire shift?",
     "region": "Malaysia",
     "topic": "Clinic access · local evidence",
     "takeaway": "An evening appointment can mean getting care without taking half a day off. The requests that arrive after closing are worth listening to.",
     "slides": [
       {
-        "title": "63.2% were open to an evening appointment",
-        "text": "Malaysia / Clinic access · local evidence 63.2% were open to an evening appointment A Malaysian study points to a practical access problem for people who work during clinic hours. A clinic at World Trade Centre Kuala Lumpur"
+        "title": "What if clinic hours overlap your entire shift?",
+        "text": "Malaysia / Clinic access · local evidence What if clinic hours overlap your entire shift? In a 2020 Malaysian survey, 63.2% said yes to a weekday appointment after 5 pm. A clinic at World Trade Centre Kuala Lumpur"
       },
       {
         "title": "What people said they would do",
-        "text": "The numbers What people said they would do 63.2% Would accept a weekday appointment after 5 pm 70.2% Would arrive more than 30 minutes early in a hypothetical public-clinic scenario 0% 50% 100% 1,144 responses collected online in 2020. This was a pandemic-era convenience survey about preferences, not a count of actual 2026 bookings."
+        "text": "The numbers What people said they would do 63.2% Would accept a weekday appointment after 5 pm 70.2% Would arrive more than 30 minutes early in a hypothetical public-clinic scenario 0% 50% 100% An evening slot can make the difference between seeing a clinician and having to ask for half a day of leave."
       },
       {
         "title": "When people said they would arrive",
-        "text": "Inside the source When people said they would arrive 70.2% said they would arrive more than 30 minutes early Figure 1 · Respondents’ arrival time The 2020 survey asked about a hypothetical visit. The paper published the responses in 2022."
+        "text": "Inside the source When people said they would arrive 70.2% said they would arrive more than 30 minutes early Figure 1 · Respondents’ arrival time The arrival-time figure comes from a hypothetical visit in a 2020 survey. Parking and work still make useful questions for a conversation about access."
       },
       {
         "title": "Arrival time was part of the problem",
-        "text": "What this looks like in care Arrival time was part of the problem 01 Parking The paper identifies parking difficulty as the leading reason cited for arriving especially early. 02 Work Work commitments were the most common reason for accepting an appointment outside office hours. Malaysia MOH’s 2025 report also describes extended-hour and after-office-hour clinic services. Configured appointment availability still depends on the branch."
+        "text": "What this looks like in care Arrival time was part of the problem 01 Parking The paper identifies parking difficulty as the leading reason cited for arriving especially early. 02 Work Work commitments were the most common reason for accepting an appointment outside office hours."
       },
       {
-        "title": "Try the late-message test",
-        "text": "Try it in your clinic Try the late-message test 01 Start with one branch Check its evening, weekend and holiday hours and which services are offered. 02 Separate requests and confirmations Give new requests a clear status and a named person for the morning review. 03 Measure the queue Track requests received after hours, requests confirmed and time to first human review. Try the whole patient journey on a fictional Saturday request."
+        "title": "A Saturday booking starts on Friday night",
+        "text": "The patient’s perspective A Saturday booking starts on Friday night 01 After closing A patient finishes work and asks which branch opens on Saturday. 02 Before the reply Knowing whether the request was received helps them decide what to do next. 03 When staff return Reception can check the requested time and send a clear confirmation."
       },
       {
         "title": "WhatsApp chatbots for clinics and hospitals",
-        "text": "AnyHealth in practice Capture a weekend request How AnyHealth helps Handle routine out-of-hours questions, capture preferences and pass the request to the clinic. How to start Bring one branch’s hours and booking rules. Send a sample message as a patient after closing. Weekend appointments Fictional demo conversation Hi, klinik buka Sabtu? I finish work late on weekdays. This demo branch opens Saturday, 9 am to 1 pm. What time would suit you? Around 11, boleh? Saturday around 11 is noted for staff review. The clinic will confirm. Link in bio to read more WhatsApp chatbots for clinics and hospitals anyhealth.asia/blog/whatsapp-chatbot-for-clinics-and-hospitals"
+        "text": "AnyHealth in practice Capture a weekend request Where AnyHealth fits AnyHealth can capture a Saturday request on Friday night. Reception confirms the time. Weekend appointments Fictional demo conversation Hi, klinik buka Sabtu? I finish work late on weekdays. This demo branch opens Saturday, 9 am to 1 pm. What time would suit you? Around 11, boleh? Saturday around 11 is noted for staff review. The clinic will confirm. Link in bio to read more WhatsApp chatbots for clinics and hospitals anyhealth.asia/blog/whatsapp-chatbot-for-clinics-and-hospitals"
       }
     ],
     "sources": [
@@ -581,34 +577,34 @@
     "id": "malaysian-speech-ai",
     "article": "whatsapp-chatbot-for-clinics-and-hospitals",
     "route": "whatsapp-chatbot-for-clinics-and-hospitals/malaysian-speech-ai",
-    "title": "Can AI get the important words right?",
+    "title": "Can clinic AI hear the difference between PJ and KL?",
     "region": "Malaysia",
     "topic": "Speech AI · Aug–Oct 2026",
     "takeaway": "For a voice booking, the test I care about is whether the clinic heard the right service, time and branch when the patient switched languages.",
     "slides": [
       {
-        "title": "Can AI get the important words right?",
-        "text": "Malaysia / Speech AI · Aug–Oct 2026 Can AI get the important words right? A new Malaysian speech benchmark asks how tools handle the language people actually speak. Hospital Kuala Lumpur, with KLCC"
+        "title": "Can clinic AI hear the difference between PJ and KL?",
+        "text": "Malaysia / Speech AI · Aug–Oct 2026 Can clinic AI hear the difference between PJ and KL? A Malaysian speech benchmark tested 1,899 audio clips across 12 domains. Hospital Kuala Lumpur, with KLCC"
       },
       {
         "title": "What Revolab put on the benchmark",
-        "text": "The numbers What Revolab put on the benchmark 1,899 annotated audio samples 12 Malaysian speech domains 5.8% word error rate reported for Revolab’s own top model Vendor-reported benchmark figures from August 2026. They do not measure AnyHealth or the safety of a clinic booking workflow."
+        "text": "The numbers What Revolab put on the benchmark 1,899 annotated audio samples 12 Malaysian speech domains 5.8% word error rate reported for Revolab’s own top model A transcript can look fluent even when one place name sends the request to the wrong branch."
       },
       {
         "title": "How the researchers tested meaning",
-        "text": "Inside the source How the researchers tested meaning 826 reference words analysed in the exploratory IIUM study 30 windows Selected clips from one Malay–English mixed recording. 4 pipelines The research compared transcription and meaning preservation across four systems. A booking-test example: verify whether the system preserved the selected branch, the clock time and a patient’s correction."
+        "text": "Inside the source How the researchers tested meaning 826 reference words analysed in the exploratory IIUM study 30 windows Selected clips from one Malay–English mixed recording. 4 pipelines The research compared transcription and meaning preservation across four systems. One mixed-language recording gave researchers a way to ask a second question: did the system preserve what the speaker meant?"
       },
       {
         "title": "One wrong word can flip the request",
-        "text": "What this looks like in care One wrong word can flip the request 01 30 windows An exploratory IIUM-led case study evaluated segments from one Malay–English mixed recording. 02 826 words The same reference words were used for lexical and meaning-preservation analysis. 03 Critical detail A word-error score can miss the practical difference between a wrong filler word and a wrong time or branch. Paper context: one recording, selected segments and four pipelines. Use examples from your own clinic to test booking detail accuracy."
+        "text": "What this looks like in care One wrong word can flip the request 01 30 windows An exploratory IIUM-led case study evaluated segments from one Malay–English mixed recording. 02 826 words The same reference words were used for lexical and meaning-preservation analysis. 03 Critical detail A word-error score can miss the practical difference between a wrong filler word and a wrong time or branch."
       },
       {
-        "title": "Check the request your patient meant",
-        "text": "Try it in your clinic Check the request your patient meant 01 Test code-switching Record sample Malay–English requests as patients actually say them. 02 Include noisy cases Try a misheard branch, an ambiguous time and a patient who changes their mind. 03 Read the details back Ask the patient to check the service, location and date before the request moves to staff. Count correct service, branch and time together. A pretty transcript can still fail the task."
+        "title": "What matters inside an eight-second voice note?",
+        "text": "The patient’s perspective What matters inside an eight-second voice note? 01 The service ‘Scaling’ tells the front desk what kind of appointment to look for. 02 The place ‘Dekat PJ’ narrows the request to a location the patient can reach. 03 The time ‘After lunch’ leaves room for interpretation. A short read-back lets the patient clarify."
       },
       {
         "title": "WhatsApp chatbots for clinics and hospitals",
-        "text": "AnyHealth in practice Read a voice note back How AnyHealth helps Turn voice intake into a request summary that the patient can check. How to start Bring two sample voice notes, one clear and one ambiguous. Check where each lands. PJ clinic bookings Fictional demo conversation ▶ 0:08 Esok after lunch ada slot untuk scaling dekat PJ? For scaling in Petaling Jaya tomorrow, do you mean around 2 pm? Yes, 2 works. I’ll send that preference to the branch for confirmation. Link in bio to read more WhatsApp chatbots for clinics and hospitals anyhealth.asia/blog/whatsapp-chatbot-for-clinics-and-hospitals"
+        "text": "AnyHealth in practice Read a voice note back Where AnyHealth fits AnyHealth can read back the service, branch and time before staff confirm a voice booking. PJ clinic bookings Fictional demo conversation ▶ 0:08 Esok after lunch ada slot untuk scaling dekat PJ? For scaling in Petaling Jaya tomorrow, do you mean around 2 pm? Yes, 2 works. I’ll send that preference to the branch for confirmation. Link in bio to read more WhatsApp chatbots for clinics and hospitals anyhealth.asia/blog/whatsapp-chatbot-for-clinics-and-hospitals"
       }
     ],
     "sources": [
@@ -633,34 +629,34 @@
     "id": "malaysia-appointment-reminders",
     "article": "reduce-no-shows-appointment-reminders",
     "route": "reduce-no-shows-appointment-reminders",
-    "title": "Fewer missed visits with a simple SMS",
+    "title": "What if a reminder made changing plans easier?",
     "region": "Malaysia",
     "topic": "Appointment reminders · local trial",
     "takeaway": "An early reschedule is a patient who still intends to come. I’d track it alongside attendance when reviewing appointment reminders.",
     "slides": [
       {
-        "title": "Fewer missed visits with a simple SMS",
-        "text": "Malaysia / Appointment reminders · local trial Fewer missed visits with a simple SMS A Malaysian randomised trial found that both SMS and phone reminders reduced missed chronic-care reviews. Universiti Malaya Medical Centre"
+        "title": "What if a reminder made changing plans easier?",
+        "text": "Malaysia / Appointment reminders · local trial What if a reminder made changing plans easier? In a Malaysian trial, 15.6% missed a visit after an SMS reminder. Without a reminder, 23% did. Universiti Malaya Medical Centre"
       },
       {
         "title": "Missed appointments by trial group",
-        "text": "The numbers Missed appointments by trial group 23.0% No reminder · 71 of 309 15.6% SMS reminder · 48 of 308 13.7% Telephone reminder · 43 of 314 0% 15% 30% Two Malaysian primary care clinics, 931 patients, published in 2009. The SMS group missed 7.4 percentage points fewer visits than the control group."
+        "text": "The numbers Missed appointments by trial group 23.0% No reminder · 71 of 309 15.6% SMS reminder · 48 of 308 13.7% Telephone reminder · 43 of 314 0% 15% 30% An early request to reschedule can help two patients: the person who needs another time and the person waiting for that slot."
       },
       {
         "title": "Where the trial’s 931 patients went",
-        "text": "Inside the source Where the trial’s 931 patients went 931 people randomly allocated across three trial arms 309 No reminder 308 Text reminder 314 Telephone reminder Participant flow redrawn from Fig. 1 and Table 2. Both reminder groups were contacted 24–48 hours before the appointment."
+        "text": "Inside the source Where the trial’s 931 patients went 931 people randomly allocated across three trial arms 309 No reminder 308 Text reminder 314 Telephone reminder A simple message made a measurable difference in this Malaysian trial published in 2009. A reply opens another possibility: finding a time the patient can attend."
       },
       {
         "title": "What the trial actually tested",
-        "text": "What this looks like in care What the trial actually tested 01 931 enrolled Adults on long-term chronic disease follow-up were recruited at two primary care practices. 02 Three groups Random allocation put people into no reminder, telephone or SMS groups. 03 24–48 hours The reminders were sent within this window before the appointment. Participant flow redrawn from Fig. 1. The trial studied SMS and calls. A reply-enabled WhatsApp pilot is a separate test."
+        "text": "What this looks like in care What the trial actually tested 01 931 enrolled Adults on long-term chronic disease follow-up were recruited at two primary care practices. 02 Three groups Random allocation put people into no reminder, telephone or SMS groups. 03 24–48 hours The reminders were sent within this window before the appointment."
       },
       {
-        "title": "Measure the result the clinic needs",
-        "text": "Try it in your clinic Measure the result the clinic needs 01 Choose one appointment type Use a comparable group and period on either side of your reminder change. 02 Make the reply actionable Supply a date, time and branch and an easy route to request a change. 03 Track both outcomes Review missed appointments and early reschedules alongside reminder delivery. Measure the impact in your clinic before promising a reduction."
+        "title": "The reply that deserves a second look",
+        "text": "The patient’s perspective The reply that deserves a second look 01 ‘Friday after five?’ The patient is telling the clinic they still want the appointment. 02 A request reaches reception Staff can check availability with the original appointment in view. 03 Both sides know the plan Once the change is confirmed, the clinic knows whether the original slot can be offered again."
       },
       {
         "title": "Appointment reminders patients can act on",
-        "text": "AnyHealth in practice Make reminders actionable How AnyHealth helps Send configured reminders and route changes to the front desk with the original request. How to start Test one appointment type and compare missed visits and early rescheduling with your baseline. SS2 physio reception Fictional demo conversation Reminder: your physio session is Thursday, 4 pm, SS2. Can change to Friday after 5? Friday after 5 is requested. Staff will confirm the new time. Link in bio to read more Appointment reminders patients can act on anyhealth.asia/blog/reduce-no-shows-appointment-reminders"
+        "text": "AnyHealth in practice Make reminders actionable Where AnyHealth fits AnyHealth can turn a reply to a reminder into a rescheduling request for reception. SS2 physio reception Fictional demo conversation Reminder: your physio session is Thursday, 4 pm, SS2. Can change to Friday after 5? Friday after 5 is requested. Staff will confirm the new time. Link in bio to read more Appointment reminders patients can act on anyhealth.asia/blog/reduce-no-shows-appointment-reminders"
       }
     ],
     "sources": [
@@ -681,34 +677,34 @@
     "id": "singapore-ai-clinical-notes",
     "article": "can-healthcare-ai-be-trusted",
     "route": "can-healthcare-ai-be-trusted/singapore-ai-clinical-notes",
-    "title": "Singapore put people in charge of AI notes",
+    "title": "Who reads an AI note before it becomes your record?",
     "region": "Singapore",
     "topic": "Clinical AI oversight · Aug 2026",
     "takeaway": "If AI helps prepare a note or route a message, the patient deserves to know which person will check it and respond.",
     "slides": [
       {
-        "title": "Singapore put people in charge of AI notes",
-        "text": "Singapore / Clinical AI oversight · Aug 2026 Singapore put people in charge of AI notes The Ministry of Health clarified who reviews AI-generated notes before they enter the clinical record. Khoo Teck Puat Hospital link bridge, Singapore"
+        "title": "Who reads an AI note before it becomes your record?",
+        "text": "Singapore / Clinical AI oversight · Aug 2026 Who reads an AI note before it becomes your record? Singapore’s Ministry of Health says a professional reviews the draft before it enters the record. Khoo Teck Puat Hospital link bridge, Singapore"
       },
       {
         "title": "From draft to clinical record",
-        "text": "The numbers From draft to clinical record 01 AI prepares a draft inside the approved workflow 02 A healthcare professional reviews and corrects the draft 03 The professional adds the reviewed note to the clinical record The August 2026 answer distinguishes the note-taking tools described from tools that diagnose, manage or treat conditions."
+        "text": "The numbers From draft to clinical record 01 AI prepares a draft inside the approved workflow 02 A healthcare professional reviews and corrects the draft 03 The professional adds the reviewed note to the clinical record Knowing who checks a note gives a patient a concrete answer when they spot something that needs correcting."
       },
       {
         "title": "What the August answer clarified",
-        "text": "Inside the source What the August answer clarified 1 review by a healthcare professional before notes enter the record Draft The tools discussed assist with documenting the consultation. Record The professional reviews and corrects the draft before adding it. For patient messaging, apply a similarly clear owner to a result question, a changed appointment or an incomplete request."
+        "text": "Inside the source What the August answer clarified 1 review by a healthcare professional before notes enter the record Draft The tools discussed assist with documenting the consultation. Record The professional reviews and corrects the draft before adding it. A draft can save typing. The healthcare professional still brings the context of the consultation to the final note."
       },
       {
         "title": "Use the same discipline in patient messaging",
-        "text": "What this looks like in care Use the same discipline in patient messaging 01 Routine question Approved operating hours or administrative information can follow the configured workflow. 02 Unclear result Send the question to a qualified person. Keep the context so the patient does not have to start over. 03 Request status Make it easy for the patient to tell whether staff have confirmed the appointment. The notes requirement comes from MOH. The patient-messaging examples show how a clinic could map ownership in its own service."
+        "text": "What this looks like in care Use the same discipline in patient messaging 01 Routine question Approved operating hours or administrative information can follow the configured workflow. 02 Unclear result Send the question to a qualified person. Keep the context so the patient does not have to start over. 03 Request status Make it easy for the patient to tell whether staff have confirmed the appointment."
       },
       {
-        "title": "See where the human actually steps in",
-        "text": "Try it in your clinic See where the human actually steps in 01 Write ownership into the workflow Decide which team receives clinical questions and which role confirms bookings. 02 Keep context with the handover Check that staff get the original message, time and pending decision. 03 Run an exception test Send a question involving a result or a confusing request and watch where it goes. The patient should know whether they are waiting for a person or have a confirmed next step."
+        "title": "When a patient asks about a result",
+        "text": "The patient’s perspective When a patient asks about a result 01 The message arrives A patient wants to know what yesterday’s result means. 02 The right person sees it Reception can pass the question and the preferred callback time to the care team. 03 The patient knows who’s next A clear handover gives them a person to expect a reply from."
       },
       {
         "title": "Can healthcare AI be trusted?",
-        "text": "AnyHealth in practice Route a clinical question How AnyHealth helps Route clinical or unclear questions to staff while handling routine enquiries from approved information. How to start Bring an opening-hours question, a booking request and a clinical question for a sample run. Care team messages Fictional demo conversation I got a result from yesterday. Can you tell me what it means? I’ll ask the care team to review your question. Can they call this afternoon? Yes, after 2. I’ll pass on your preference. The care team will respond directly. Link in bio to read more Can healthcare AI be trusted? anyhealth.asia/blog/can-healthcare-ai-be-trusted"
+        "text": "AnyHealth in practice Route a clinical question Where AnyHealth fits AnyHealth can pass a results question and callback preference to the care team. Care team messages Fictional demo conversation I got a result from yesterday. Can you tell me what it means? I’ll ask the care team to review your question. Can they call this afternoon? Yes, after 2. I’ll pass on your preference. The care team will respond directly. Link in bio to read more Can healthcare AI be trusted? anyhealth.asia/blog/can-healthcare-ai-be-trusted"
       }
     ],
     "sources": [
@@ -733,34 +729,34 @@
     "id": "kpj-care-network",
     "article": "ai-for-multi-branch-clinic-chains",
     "route": "ai-for-multi-branch-clinic-chains",
-    "title": "What it takes to connect 29 hospitals",
+    "title": "Which of 29 hospitals should a patient call?",
     "region": "Malaysia",
     "topic": "Care networks · Nov 2026",
     "takeaway": "A network of 29 hospitals still starts with one patient asking which location can see them. Good coordination keeps the next step clear.",
     "slides": [
       {
-        "title": "What it takes to connect 29 hospitals",
-        "text": "Malaysia / Care networks · Nov 2026 What it takes to connect 29 hospitals KPJ’s November Care Network launch puts GP partners, specialist centres and hospitals into one coordination model. KPJ Batu Pahat Specialist Hospital, Johor"
+        "title": "Which of 29 hospitals should a patient call?",
+        "text": "Malaysia / Care networks · Nov 2026 Which of 29 hospitals should a patient call? KPJ’s Care Network connects GP partners, specialist centres and 29 hospitals. KPJ Batu Pahat Specialist Hospital, Johor"
       },
       {
         "title": "The model at a glance",
-        "text": "The numbers The model at a glance 29 KPJ hospitals in the network GP primary care partners as a local entry point ACC ambulatory specialist care as an intermediate option This is KPJ’s published network structure. The scale is an example of the coordination problem, not an AnyHealth deployment."
+        "text": "The numbers The model at a glance 29 KPJ hospitals in the network GP primary care partners as a local entry point ACC ambulatory specialist care as an intermediate option A network can offer a wide choice of services. A patient generally needs one answer about one location today."
       },
       {
         "title": "Follow the referral through the network",
-        "text": "Inside the source Follow the referral through the network 29 KPJ hospitals in the published care network GP partner Local entry and coordination. Specialist centre Ambulatory specialist care. Hospital Hospital services when the pathway requires them. The launch describes the published network model. For any branch workflow, check who receives the request and closes the loop."
+        "text": "Inside the source Follow the referral through the network 29 KPJ hospitals in the published care network GP partner Local entry and coordination. Specialist centre Ambulatory specialist care. Hospital Hospital services when the pathway requires them. A GP, a specialist centre and a hospital can each be the right destination at a different point in someone’s care."
       },
       {
         "title": "One entry point still needs local rules",
-        "text": "What this looks like in care One entry point still needs local rules 01 What the patient asks The service, preferred area, time and any constraints. 02 What the branch provides Its hours, services, availability rules and handover owner. 03 What happens next The request goes to the selected team. The patient sees when it has been confirmed. A common contact route and clear branch-level ownership can coexist. Start by mapping your actual branch differences."
+        "text": "What this looks like in care One entry point still needs local rules 01 What the patient asks The service, preferred area, time and any constraints. 02 What the branch provides Its hours, services, availability rules and handover owner. 03 What happens next The request goes to the selected team. The patient sees when it has been confirmed."
       },
       {
-        "title": "Run one request through two branches",
-        "text": "Try it in your clinic Run one request through two branches 01 Pick a difference Use two locations with different public-holiday hours or services. 02 Test the exception Ask for a visit at a closed branch, then see what information is offered next. 03 Check the queue Trace which team received the request, who reviews it and what the patient sees. Measure correctly routed requests and unresolved handovers at branch level."
+        "title": "One number, two very different branches",
+        "text": "The patient’s perspective One number, two very different branches 01 A public holiday The nearest branch may be closed while another location is open. 02 A specific service A suitable branch also needs to offer the appointment the patient wants. 03 A confirmed handover The patient knows where to go once the receiving team confirms the visit."
       },
       {
         "title": "How AI helps multi-branch clinic chains",
-        "text": "AnyHealth in practice Route to the right branch How AnyHealth helps Use a configured shared number to answer branch-specific questions and route appointment requests. How to start Bring two branch profiles. Try the same service on a public holiday and check which team receives it. Branch reception Fictional demo conversation Is your USJ branch open this public holiday? USJ is closed in this demo. The Subang branch is open, 9 am to noon. Subang around 10 please. I’ll pass 10 am to the Subang team. They’ll confirm if it’s available. Link in bio to read more How AI helps multi-branch clinic chains anyhealth.asia/blog/ai-for-multi-branch-clinic-chains"
+        "text": "AnyHealth in practice Route to the right branch Where AnyHealth fits AnyHealth can use each branch’s hours and services to route enquiries from one shared number. Branch reception Fictional demo conversation Is your USJ branch open this public holiday? USJ is closed in this demo. The Subang branch is open, 9 am to noon. Subang around 10 please. I’ll pass 10 am to the Subang team. They’ll confirm if it’s available. Link in bio to read more How AI helps multi-branch clinic chains anyhealth.asia/blog/ai-for-multi-branch-clinic-chains"
       }
     ],
     "sources": [
